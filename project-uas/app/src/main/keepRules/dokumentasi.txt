@@ -1,0 +1,10 @@
+sudah bisa jalan dengan sederhana bisa inputkan dengan chace di simpan sementara pada api sederhana namun masih memiliki kuruangan
+fatal pada bagian update dan delete.
+
+selanjutya tingl merapihkan ui d an beberapa logika serta beberpa fungsi yang seharusnya ada
+
+untuk melakuakn submit pada github wajib menggunakan brach
+
+format : feat/umar-( sesuai yang di kerjakan / misalkan ui/ux)
+
+namun hanya menggunakn 3 brach sessuai dengan path yang di ambil saja

@@ -1,0 +1,118 @@
+{
+  "info": {
+    "name": "SiagaWarga RESTful API Collection (UAS)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Auth - Login",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"petugas@sigap.com\",\n  \"password\": \"password123\"\n}"
+        },
+        "url": {"raw": "http://localhost/siagawarga-api/login.php", "protocol": "http", "host": ["localhost"], "path": ["siagawarga-api", "login.php"]}
+      }
+    },
+    {
+      "name": "Auth - Register",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Warga Baru\",\n  \"email\": \"warga@mail.com\",\n  \"password\": \"secret123\"\n}"
+        },
+        "url": {"raw": "http://localhost/siagawarga-api/register.php", "protocol": "http", "host": ["localhost"], "path": ["siagawarga-api", "register.php"]}
+      }
+    },
+    {
+      "name": "Reports - Get List (Search & Filter)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost/siagawarga-api/reports.php?q=Banjir&priority=Tinggi",
+          "protocol": "http",
+          "host": ["localhost"],
+          "path": ["siagawarga-api", "reports.php"],
+          "query": [
+            {"key": "q", "value": "Banjir"},
+            {"key": "priority", "value": "Tinggi"}
+          ]
+        }
+      }
+    },
+    {
+      "name": "Reports - Get Detail",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost/siagawarga-api/reports.php?id=1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "path": ["siagawarga-api", "reports.php"],
+          "query": [{"key": "id", "value": "1"}]
+        }
+      }
+    },
+    {
+      "name": "Reports - Create Report (Triase)",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Evakuasi Balita & Lansia Terisolir\",\n  \"description\": \"Dibutuhkan perahu karet dan tim medis darurat untuk evakuasi 5 lansia dan 3 balita.\",\n  \"location\": \"Dusun Sejahtera RT 01\",\n  \"category_id\": 1,\n  \"vulnerable_group_id\": 1,\n  \"priority\": \"Tinggi\",\n  \"status\": \"Pending\",\n  \"evidence_photo\": \"https://images.unsplash.com/photo-1547683905\"\n}"
+        },
+        "url": {"raw": "http://localhost/siagawarga-api/reports.php", "protocol": "http", "host": ["localhost"], "path": ["siagawarga-api", "reports.php"]}
+      }
+    },
+    {
+      "name": "Reports - Update Report Status",
+      "request": {
+        "method": "PUT",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"Selesai\",\n  \"priority\": \"Tinggi\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost/siagawarga-api/reports.php?id=1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "path": ["siagawarga-api", "reports.php"],
+          "query": [{"key": "id", "value": "1"}]
+        }
+      }
+    },
+    {
+      "name": "Reports - Delete Report",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "http://localhost/siagawarga-api/reports.php?id=1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "path": ["siagawarga-api", "reports.php"],
+          "query": [{"key": "id", "value": "1"}]
+        }
+      }
+    },
+    {
+      "name": "Categories - Get All",
+      "request": {
+        "method": "GET",
+        "url": {"raw": "http://localhost/siagawarga-api/categories.php", "protocol": "http", "host": ["localhost"], "path": ["siagawarga-api", "categories.php"]}
+      }
+    },
+    {
+      "name": "Vulnerable Groups - Get All",
+      "request": {
+        "method": "GET",
+        "url": {"raw": "http://localhost/siagawarga-api/vulnerable-groups.php", "protocol": "http", "host": ["localhost"], "path": ["siagawarga-api", "vulnerable-groups.php"]}
+      }
+    }
+  ]
+}

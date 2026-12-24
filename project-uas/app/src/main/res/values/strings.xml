@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">SiagaWarga - Pelaporan Darurat &amp; Kemanusiaan</string>
+    <string name="action_settings">Settings</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="lorem_ipsum">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</string>
+    <string name="nav_reports">Laporan Darurat</string>
+    <string name="nav_create">Buat Laporan</string>
+    <string name="nav_profile">Profil &amp; Audit</string>
+    <string name="title_dashboard">SiagaWarga: Triase &amp; Bantuan Kemanusiaan</string>
+    <string name="hint_search">Cari laporan darurat, lokasi, atau kelompok rentan…</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_high">Darurat Tinggi</string>
+    <string name="filter_vulnerable">Lansia / Balita</string>
+    <string name="filter_completed">Selesai</string>
+    <string name="btn_submit">Kirim Laporan &amp; Triase</string>
+    <string name="label_title">Judul Kondisi Darurat</string>
+    <string name="label_description">Kronologi &amp; Detail Kondisi</string>
+    <string name="label_location">Lokasi Kejadian / Titik Bencana</string>
+    <string name="label_category">Kategori Darurat</string>
+    <string name="label_vulnerable">Kelompok Rentan Prioritas</string>
+    <string name="label_priority">Tingkat Prioritas Triase</string>
+</resources>
